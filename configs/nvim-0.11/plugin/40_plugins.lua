@@ -56,8 +56,8 @@ now_if_args(function()
   -- for the installation to finish before opening a file for added language(s).
   local languages = {
     'lua',
-    'vimdoc',
     'markdown',
+    'vimdoc',
     'python',
     'swift',
     'javascript',

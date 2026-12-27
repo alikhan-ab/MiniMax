@@ -28,15 +28,16 @@ local now, later = MiniDeps.now, MiniDeps.later
 local now_if_args = Config.now_if_args
 
 -- Step one ===================================================================
--- Enable 'miniwinter' color scheme. It comes with 'mini.nvim' and uses 'mini.hues'.
+-- Enable 'minischeme' color scheme. It comes with 'mini.nvim' and uses 'mini.hues'.
 --
 -- See also:
 -- - `:h mini.nvim-color-schemes` - list of other color schemes
 -- - `:h MiniHues-examples` - how to define highlighting with 'mini.hues'
 -- - 'plugin/40_plugins.lua' honorable mentions - other good color schemes
-now(function() vim.cmd('colorscheme miniwinter') end)
+now(function() vim.cmd('colorscheme minischeme') end)
 
 -- You can try these other 'mini.hues'-based color schemes (uncomment with `gcc`):
+-- now(function() vim.cmd('colorscheme miniwinter') end)
 -- now(function() vim.cmd('colorscheme minispring') end)
 -- now(function() vim.cmd('colorscheme minisummer') end)
 -- now(function() vim.cmd('colorscheme miniautumn') end)
@@ -49,6 +50,7 @@ now(function() vim.cmd('colorscheme miniwinter') end)
 -- - `\` + key - toggle common options. Like `\h` toggles highlighting search.
 -- - `<C-hjkl>` (four combos) - navigate between windows.
 -- - `<M-hjkl>` in Insert/Command mode - navigate in that mode.
+-- - `*` and `#` start the search without moving the cursor.
 --
 -- See also:
 -- - `:h MiniBasics.config.options` - list of adjusted options
@@ -63,6 +65,8 @@ now(function()
       windows = true,
       -- Create `<M-hjkl>` mappings for navigation in Insert and Command modes
       move_with_alt = true,
+      -- Make */# not move cursor and better integrated n/N
+      search = true,
     },
   })
 end)
@@ -599,15 +603,6 @@ later(function()
       map.gen_integration.diagnostic(),
     },
   })
-
-  -- Map built-in navigation characters to force map refresh
-  for _, key in ipairs({ 'n', 'N', '*', '#' }) do
-    local rhs = key
-      -- Also open enough folds when jumping to the next match
-      .. 'zv'
-      .. '<Cmd>lua MiniMap.refresh({}, { lines = false, scrollbar = false })<CR>'
-    vim.keymap.set('n', key, rhs)
-  end
 end)
 
 -- Move any selection in any direction. Example usage in Normal mode:

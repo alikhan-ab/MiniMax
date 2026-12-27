@@ -1,4 +1,4 @@
-<p align="center"> <img src="logo.png" alt="mini.nvim" style="max-width:100%;border:solid 2px"/> </p>
+<p align="center"> <img src="https://github.com/nvim-mini/assets/blob/main/logo-3/logo-minimax_xmas.svg?raw=true" alt="MiniMax" style="max-width:100%;border:solid 2px"/> </p>
 
 ## Neovim with maximum MINI
 
@@ -13,15 +13,15 @@ Explore [reference configs](configs). The most appropriate one is picked during 
 
 See [change log](CHANGELOG.md) for a history of changes.
 
-If you find this project useful, please consider leaving a Github star.
+If you find this project useful, please consider leaving a star on any [supported code forge](#setting-up).
 
 ### How it looks
 
-<a href="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_1.png?raw=true"> <img alt="During setup" src="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_1.png?raw=true" style="width: 45%"/> </a>
-<a href="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_2.png?raw=true"> <img alt="Picker" src="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_2.png?raw=true" style="width: 45%"/> </a>
+<a href="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_1.png?raw=true"> <img alt="After setup" src="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_1.png?raw=true" style="width: 45%; border:solid 2px"/> </a>
+<a href="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_2.png?raw=true"> <img alt="Picker" src="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_2.png?raw=true" style="width: 45%; border:solid 2px"/> </a>
 
-<a href="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_3.png?raw=true"> <img alt="Clues" src="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_3.png?raw=true" style="width: 45%"/> </a>
-<a href="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_4.png?raw=true"> <img alt="File explorer" src="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_4.png?raw=true" style="width: 45%"/> </a>
+<a href="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_3.png?raw=true"> <img alt="Clues" src="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_3.png?raw=true" style="width: 45%; border:solid 2px"/> </a>
+<a href="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_4.png?raw=true"> <img alt="File explorer" src="https://github.com/nvim-mini/assets/blob/main/demo/demo-minimax_4.png?raw=true" style="width: 45%; border:solid 2px"/> </a>
 
 ### What it is not
 
@@ -85,7 +85,13 @@ NVIM_APPNAME=nvim-minimax nvim
 
 Notes:
 
-- MiniMax project can be downloaded manually (like via GitHub UI).
+- This project is hosted on several code forges (use preferred link in the first "Download" step):
+
+    - https://github.com/nvim-mini/MiniMax (main)
+    - https://tangled.org/nvim-mini.org/MiniMax (mirror)
+    - https://codeberg.org/nvim-mini/MiniMax (mirror)
+
+- MiniMax project can be downloaded manually (like via code forge UI).
 
 - With `NVIM_APPNAME=nvim-minimax` config directory is '\~/.config/nvim-minimax' on Unix and '\~/AppData/Local/nvim-minimax' on Windows.
 
